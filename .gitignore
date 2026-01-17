@@ -1,0 +1,39 @@
+ Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+.DS_Store
+Thumbs.db
+
+#
+docker-data/
+*.log
+
+*.egg-info/
+dist/
+build/
+.pyre/
+
+local_settings.py
+db.sqlite3
+
+alembic/versions/*.py  # ← ХРАНИМ файлы миграций
+alembic/__pycache__/   # ← НЕ храним кеши
+EOF
